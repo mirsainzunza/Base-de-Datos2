@@ -1,0 +1,155 @@
+group: mi-tienda
+
+
+empleado = {
+    no_empleado:number, nombres:string, primer_apellido:string, segundo_apellido:string, puesto:string, fecha_nacimiento:date, fecha_ingreso:date, direccion:string, sueldo:number
+    1, "Andrew", "López", "Martínez", "vendedor", 1982-02-18, 2012-08-14, "11120 Ave los laureles", 10000
+    2, "Nancy", "Gómez", null, "vendedor", 1988-12-08, 2012-08-14, "825 Ave 8", 10000
+    3, "Janeth", "Rodríguez", null, "vendedor", 1993-08-29, 2012-09-01, "1111 Ave 6", 10000
+    4, "Margarita", "Martínez", "Avilez", "vendedor", 1997-09-19, 2013-05-03, "683 Calle 10", 9500
+    5, "José", "Barrios", null, "vendedor", 1996-03-03, 2013-07-17, "7727 Ave 41", 9500
+    6, "Michael", "Núñez", "Rodríguez", "vendedor", 1983-07-01, 2013-11-17, "582 Boulevard Norte", 9500
+    7, "Juan Roberto", "Zelaya", "Gómez", "vendedor", 1990-05-29, 2014-06-02, "590 Boulevard Norte", 9000
+    8, "Laura María", "Ortiz", "Gómez", "vendedor", 1994-01-09, 2014-07-04, "923 Ave  8", 9000
+
+}
+
+telefono_empleado = {
+    no_empleado:number, telefono:string
+    1, "2763-7893"
+    1, "9845-1236"
+    1, "3256-7895"
+    2, "8678-1236"
+    3, "9784-1473"
+    3, "2763-4589"
+    4, "3232-8569"
+    5, "9856-6541"
+    7, "8823-4869"
+    7, "2263-4789"
+    8, "9874-3254"
+    8, "9954-1236"
+}
+
+cliente = {
+    codigo_cliente:number, nombres:string, primer_apellido:string, segundo_apellido:string, direccion:string, telefono:string
+    1, "Carla María", "Ardon", "Barrios", "254 Ave Norte", "2763-2458"
+    2, "Nancy", "Bonilla", null, "25 Ave 9", "2763-2356"
+    3, "Lucy", "Muñoz", null, "11 Ave 7", "2276-5879"
+    4, "Margaret", "López", "López", "83 Calle 9", "2276-4879"
+    5, "María", "Gómez", null, "77 Ave 9", "2263-4896"
+    6, "José Rolando", "Rodríguez", "Zelaya", "582 Boulevard Norte", "2445-1236"
+    7, "José Rolando", "Martínez", null, "590 Boulevard Sur", "2389-6548"
+    8, "Laura", "Barrios", "López", "723 Ave  8", "2356-7893"
+    9, "Andrew Roberto", "Núñez", "Guillen", "375 Ave Norte", "3325-9048"
+    10, "Nancy Julissa", "Zelaya", null, "113 Ave 9", "9763-2458"
+    11, "Yulisa", "Ortiz", null, "95 Ave 7", "3863-2356"
+    12, "Mariana", "Guillén", null, "78 Calle 9", "9276-5875"
+    13, "Josue", "Almendares", "Bonilla", "55 Ave 9", "3276-4879"
+    14, "Andrés", "Mondragon", null, "378 Boulevard Norte", "8963-4896"
+    15, "Roberto", "Barrios", "Martínez", "451 Boulevard Sur", "3845-1236"
+    16, "Laura", "Almendares", null, "653 Ave  8", "9989-6548"
+    17, "Lucia Elena", "Gómez", "Rodríguez", "254 Ave Sur", "9756-7893"
+    18, "Miguel", "Avilez", null, "25 Ave 79", "2234-9078"
+    19, "Alberto", "López", "Rodríguez", "11 Ave 216", "9891-2560"
+    20, "Laura", "Núñez", "Martínez", "83 Calle 103", "2901-7842"
+}
+
+producto = {
+    codigo_producto:number, nombre_producto:string, existencia:number, precio_compra:number, precio_venta:number
+    1, "Carro de Juguete", 70,  35, 50
+    2, "Camisa de niño", 95,  150, 225
+    3, "Camisa de mujer", 100,  175, 250
+    4, "Zapatos de mujer", 50,  350, 500
+    5, "Bolsas reutilizables", 157,  15, 20
+    6, "Consola de videojuego", 20,  950, 1300
+    7, "Reloj de hombre", 10,  750, 1000
+    8, "Camiseta de hombre", 125,  180, 260
+    9, "Pantalón de mujer", 100,  250, 350
+    10, "Pantalón de hombre", 112,  260, 375
+    11, "Desodorante de baño", 48,  60, 85
+    12, "Utensilios de cocina", 90,  113, 160
+    13, "Pulseras de goma", 45,  50, 70
+    14, "Adorno navideño", 178,  35, 50
+    15, "Peluche grande", 50,  150, 200
+}
+
+venta = {
+    no_factura:string, fecha_venta:date, no_empleado:number, codigo_cliente:number
+    "10-00001", 2012-08-31, 1, 1
+    "10-00002", 2012-08-31, 2, 2
+    "10-00003", 2012-09-02, 1, 3
+    "10-00004", 2012-09-02, 2, 4
+    "10-00005", 2012-09-02, 3, 1
+    "11-00001", 2013-02-04, 2, 5
+    "11-00002", 2013-02-04, 1, 6
+    "11-00003", 2013-03-06, 2, 7
+    "11-00004", 2013-03-07, 3, 8
+    "11-00005", 2013-04-25, 1, 9
+    "11-00006", 2013-04-26, 1, 10
+    "11-00007", 2013-05-09, 4, 5
+    "11-00008", 2013-06-20, 1, 7
+    "11-00009", 2013-09-20, 4, 8
+    "11-00010", 2013-11-29, 5, 5
+    "12-00001", 2014-04-20, 1, 11
+    "12-00002", 2014-05-15, 4, 12
+    "12-00003", 2014-06-10, 5, 13
+    "12-00004", 2014-06-28, 6, 14
+    "12-00005", 2014-07-19, 7, 15
+    "12-00006", 2014-08-29, 1, 16
+    "12-00007", 2014-08-29, 5, 17
+    "12-00008", 2014-11-25, 7, 18
+    "12-00009", 2014-11-25, 4, 19
+    "12-00010", 2014-12-08, 1, 20
+}
+
+
+
+detalle_venta = {
+    no_factura:string, codigo_producto:number, cantidad:number, precio:number
+    "10-00001", 1, 2, 45
+    "10-00001", 2, 3, 220
+    "10-00002", 3, 1, 245
+    "10-00002", 4, 4, 490
+    "10-00003", 5, 1, 18
+    "10-00003", 6, 1, 1250
+    "10-00003", 7, 1, 1000
+    "10-00004", 8, 2, 250
+    "10-00005", 9, 3, 330
+    "11-00001", 10, 4, 375
+    "11-00001", 12, 1, 85
+    "11-00002", 12, 3, 160
+    "11-00002", 13, 1, 70
+    "11-00002", 14, 1, 50
+    "11-00003", 15, 1, 200
+    "11-00004", 1, 1, 50
+    "11-00005", 2, 3, 225
+    "11-00006", 3, 4, 250
+    "11-00007", 4, 1, 500
+    "11-00008", 5, 1, 20
+    "11-00009", 6, 1, 1300
+    "11-00010", 7, 1, 1000
+    "12-00001", 8, 1, 260
+    "12-00001", 9, 1, 350
+    "12-00001", 10, 2, 375
+    "12-00002", 12, 4, 85
+    "12-00002", 12, 1, 160
+    "12-00003", 13, 3, 70
+    "12-00003", 14, 1, 50
+    "12-00004", 15, 2, 200
+    "12-00004", 1, 1, 50
+    "12-00005", 2, 1, 225
+    "12-00005", 3, 1, 250
+    "12-00005", 4, 2, 500
+    "12-00006", 5, 1, 20
+    "12-00006", 6, 1, 1300
+    "12-00006", 7, 3, 1000
+    "12-00007", 8, 1, 260
+    "12-00007", 9, 1, 350
+    "12-00007", 10, 4, 375
+    "12-00008", 12, 1, 85
+    "12-00008", 12, 5, 160
+    "12-00008", 13, 1, 70
+    "12-00009", 14, 4, 50
+    "12-00009", 15, 2, 200
+    "12-00010", 1, 3, 50
+}
